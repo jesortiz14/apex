@@ -1,18 +1,20 @@
-# AETHEL | Distributed Field-Computation Engine
+# APEX: High-Performance Distributed Compute Engine
 
-AETHEL is a high-performance, decentralized engine for the simulation and analysis of physical fields at high energy scales. 
+APEX is a C++17 engine designed for low-latency simulation of high-energy physical fields. Built for engineers who prioritize cycle-accurate efficiency over abstraction.
 
-## Technical Specs
-- **Core:** C++17 (Performance-critical path)
-- **Orchestration:** Python 3.12 (Distributed node management)
-- **Protocol:** P2P Socket-based communication
+## Core Architecture
+- **Engine:** C++17 (Optimized for SIMD and multi-core execution).
+- **Orchestration:** Python 3.12 (Asynchronous node-to-node communication).
+- **Communication:** Low-latency socket protocol for distributed node clusters.
 
-## Objective
-To achieve arbitrary computational efficiency in field-state convergence. 
+## Performance Philosophy
+"The codebase is the specification." 
+APEX rejects bloated frameworks. We aim for raw compute-per-cycle. If your code isn't efficient, it doesn't make it to the main branch.
 
-## Requirements for Contributors
-- High proficiency in system-level C++.
-- Understanding of low-latency networking.
-- Focus on cycle-accurate execution.
+## Getting Started
+```bash
+# Build the engine
+make
 
-*The codebase is the specification.*
+# Execute the orchestrator
+python3 bridge/controller.py
